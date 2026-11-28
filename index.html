@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoxNexa | Accessible Communication</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="VoxNexa home"><span class="brand-icon">↔</span> VoxNexa</a>
+    <nav aria-label="Main navigation">
+      <a href="#tools">Communication Tools</a>
+      <a href="#signs">Learn Signs</a>
+      <a href="#emergency">Emergency Help</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">COMMUNICATION WITHOUT BARRIERS</p>
+        <h1>Every voice deserves<br><span>to be understood.</span></h1>
+        <p>VoxNexa brings speech, text, and sign-language learning together in one simple, accessible place.</p>
+        <a class="primary-button" href="#tools">Explore tools <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="bubble bubble-main">Hello!</div>
+        <div class="bubble bubble-small">👋</div>
+        <div class="sound-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <section class="section" id="tools">
+      <div class="section-heading">
+        <p class="eyebrow">YOUR COMMUNICATION TOOLKIT</p>
+        <h2>Choose how you communicate</h2>
+        <p>Try the tools below. Speech features work in supported browsers and may ask for microphone permission.</p>
+      </div>
+
+      <div class="tool-grid">
+        <article class="tool-card">
+          <div class="card-icon purple">🎙</div>
+          <h3>Speech to Text</h3>
+          <p>Speak into your microphone and see your words appear as text.</p>
+          <button class="button" id="startRecognition">Start listening</button>
+          <button class="button button-light" id="stopRecognition" disabled>Stop</button>
+          <p class="status" id="speechStatus" role="status">Ready when you are.</p>
+          <label for="speechOutput">Recognized text</label>
+          <textarea id="speechOutput" rows="4" placeholder="Your speech will appear here..."></textarea>
+          <button class="text-button" id="clearSpeech">Clear text</button>
+        </article>
+
+        <article class="tool-card">
+          <div class="card-icon blue">🔊</div>
+          <h3>Text to Speech</h3>
+          <p>Type a message and let your device read it aloud.</p>
+          <label for="ttsInput">Your message</label>
+          <textarea id="ttsInput" rows="4" placeholder="Type something you want to hear..."></textarea>
+          <div class="button-row">
+            <button class="button" id="speakText">Speak</button>
+            <button class="button button-light" id="stopSpeech">Stop voice</button>
+          </div>
+          <p class="status" id="ttsStatus" role="status">Enter text to begin.</p>
+        </article>
+
+        <article class="tool-card">
+          <div class="card-icon green">♿</div>
+          <h3>Accessibility Settings</h3>
+          <p>Adjust the page to make reading more comfortable.</p>
+          <div class="setting-row">
+            <span><strong>Larger text</strong><small>Increase page text size</small></span>
+            <button class="button button-light" id="toggleLargeText" aria-pressed="false">Turn on</button>
+          </div>
+          <div class="setting-row">
+            <span><strong>High contrast</strong><small>Improve text contrast</small></span>
+            <button class="button button-light" id="toggleContrast" aria-pressed="false">Turn on</button>
+          </div>
+          <p class="status">Your settings apply to this page.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section signs-section" id="signs">
+      <div class="section-heading">
+        <p class="eyebrow">LEARN SOMETHING NEW</p>
+        <h2>Everyday sign-language words</h2>
+        <p>Start with a few useful expressions. These are learning prompts, not animated sign demonstrations.</p>
+      </div>
+      <div class="sign-grid">
+        <article class="sign-card"><span>👋</span><h3>Hello</h3><p>A friendly greeting.</p></article>
+        <article class="sign-card"><span>🙏</span><h3>Thank you</h3><p>Show appreciation.</p></article>
+        <article class="sign-card"><span>🤝</span><h3>Help</h3><p>Ask someone for assistance.</p></article>
+        <article class="sign-card"><span>💧</span><h3>Water</h3><p>A useful everyday word.</p></article>
+      </div>
+      <p class="note">Sign languages differ by region. For accurate hand shapes and movement, learn from a qualified sign-language teacher or trusted local learning resource.</p>
+    </section>
+
+    <section class="emergency-section" id="emergency">
+      <div>
+        <p class="eyebrow">QUICK COMMUNICATION</p>
+        <h2>Need help communicating?</h2>
+        <p>Use this message to explain what support you need. You can edit it before speaking or copying it.</p>
+      </div>
+      <div class="emergency-panel">
+        <label for="helpMessage">Quick message</label>
+        <textarea id="helpMessage" rows="3">I need help communicating. Please speak clearly and give me a moment to respond.</textarea>
+        <div class="button-row">
+          <button class="button" id="speakHelp">Read message aloud</button>
+          <button class="button button-light" id="copyHelp">Copy message</button>
+        </div>
+        <p class="status" id="helpStatus" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#"><span class="brand-icon">↔</span> VoxNexa</a>
+    <p>Building bridges through accessible communication.</p>
+    <small>Student project prototype · Speech support depends on browser and device capabilities.</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
