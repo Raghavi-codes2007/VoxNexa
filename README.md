@@ -6,7 +6,7 @@ VoxNexa is an inclusive communication research project and working web prototype
 
 ## Open the website
 
-The website source is included in this repository. A public live website link will be added here after GitHub Pages is enabled and its deployment is verified.
+[Visit the VoxNexa website](https://voicebridge-accessib-tq2t.bolt.host/)
 
 ## Current prototype features
 
