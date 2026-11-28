@@ -2,71 +2,77 @@
 
 **Bridging communication through accessible technology.**
 
-VoxNexa is an evolving research project exploring how technology can make everyday communication more accessible and inclusive. Its initial direction focuses on the intersection of speech-to-text experiences, sign-language learning, and accessible digital interaction.
+VoxNexa is an inclusive communication research project and working web prototype. It explores how browser-based speech technologies and accessible interface design can support communication across different needs, with the long-term potential to evolve into a product.
 
-The project is being developed with a research-first mindset, with the long-term possibility of growing into a practical product.
+## Open the website
 
-## Vision
+The website source is included in this repository. A public live website link will be added here after GitHub Pages is enabled and its deployment is verified.
 
-Explore and develop technology that helps reduce communication barriers and supports more inclusive interactions across different communication needs.
+## Current prototype features
 
-## Research Direction
+- **Speech-to-Text:** Uses the browser Web Speech API where supported. Microphone permission is required.
+- **Text-to-Speech:** Reads entered text aloud using the browser Speech Synthesis API.
+- **Accessibility Settings:** Includes larger-text and high-contrast toggles.
+- **Sign-Language Learning Starter Cards:** Provides introductory everyday-word prompts. These are not a complete sign-language course or verified sign demonstrations.
+- **Quick Communication Message:** Lets users edit a support message, read it aloud, or copy it.
 
-The initial areas of exploration include:
+Speech features depend on browser and device support. The prototype is not an emergency service and should not be relied on as one.
 
-- **Speech-to-text:** Investigating ways to make spoken communication available as readable text.
-- **Sign-language learning:** Exploring approachable digital experiences that support sign-language learning.
-- **Accessible interaction:** Considering usability, clarity, and inclusive design throughout the experience.
+## Technology Stack
 
-These are areas of research and intended direction; implementation and capabilities will be documented as the project develops.
+- HTML5
+- CSS3
+- JavaScript
+- Web Speech API
+- Speech Synthesis API
 
-## Project Goals
+## Run locally
 
-1. Understand communication-accessibility needs and relevant user scenarios.
-2. Research suitable technologies and interaction approaches.
-3. Develop and evaluate prototypes.
-4. Learn from testing and refine the project direction.
-5. Assess opportunities for a reliable, useful product.
+1. Clone the repository:
 
-## Development Status
+   `git clone https://github.com/Raghavi-codes2007/VoxNexa.git`
 
-**Stage:** Early-stage research and project development.
+2. Open the `VoxNexa` folder.
+3. Open `index.html` in a recent browser such as Chrome or Edge.
+4. Allow microphone access when prompted to try speech recognition.
 
-This repository is the home for project documentation, research notes, design decisions, and implementation as they are added. Features should be considered experimental until they are documented and validated here.
-
-## Guiding Principles
-
-- Accessibility and inclusion
-- User-centred design
-- Responsible and transparent development
-- Clear documentation
-- Iterative research and evaluation
-
-## Roadmap
-
-- [ ] Define the initial problem scope and target use cases
-- [ ] Review relevant accessibility standards and existing approaches
-- [ ] Document requirements and success criteria
-- [ ] Explore and compare technical approaches
-- [ ] Build an initial prototype
-- [ ] Evaluate usability and accessibility
-- [ ] Refine the concept based on findings
+Some browser speech features may require a supported browser, an internet connection, and a secure context such as HTTPS or localhost.
 
 ## Repository Structure
 
-The repository structure will evolve as research, documentation, and prototype development progress.
+```text
+VoxNexa/
+├── index.html          # Website structure and content
+├── style.css           # Responsive styling and accessibility themes
+├── script.js           # Speech features and page interactions
+├── docs/               # Project documentation
+├── research/           # Research notes and literature reviews
+├── design/             # UI/UX and design decisions
+├── src/                # Reserved for future source modules
+└── tests/              # Testing and evaluation materials
+```
 
-## Contributing and Feedback
+## Research Vision
 
-At this early stage, the project is being developed iteratively. Suggestions, research references, and constructive feedback are welcome through GitHub Issues.
+VoxNexa follows a research-first development approach:
+
+1. Understand communication-accessibility needs.
+2. Research relevant technologies and existing solutions.
+3. Develop and document prototypes.
+4. Evaluate usability, accessibility, and limitations.
+5. Refine the project toward a reliable product.
 
 ## Project Identity
 
-**Name:** VoxNexa  
-**Type:** Research project with product-development potential  
-**Focus:** Communication accessibility and inclusive technology  
-**Tagline:** Bridging communication through accessible technology.
+- **Name:** VoxNexa
+- **Type:** Research project with product-development potential
+- **Focus:** Communication accessibility and inclusive technology
+- **Tagline:** Bridging communication through accessible technology.
+
+## Feedback
+
+Suggestions, research references, and constructive feedback are welcome through GitHub Issues.
 
 ---
 
-*VoxNexa is a developing project. This README describes its vision and research direction, not a claim that all proposed capabilities are already implemented.*
+*VoxNexa is an evolving prototype. The features listed above describe the current implementation; future research ideas are not presented as completed functionality.*
